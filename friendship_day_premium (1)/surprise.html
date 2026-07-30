@@ -1,0 +1,6 @@
+<html><head><style>body{display:flex;justify-content:center;align-items:center;height:100vh;background:linear-gradient(135deg,#ff6fb1,#9b7bff);overflow:hidden}h1,p{color:white;text-align:center}canvas{position:fixed;inset:0}</style></head><body><canvas id=c></canvas><div><h1>💖 Happy Friendship Day 💖</h1><p id=t></p></div><script>
+let m='My Short HG 🌸\nThank you for filling my life with smiles, laughter and unforgettable memories! ❤️';
+let i=0;setInterval(()=>{if(i<m.length)document.getElementById('t').innerHTML+=m[i++]=='\n'?'<br>':m[i-1]},50);
+let x=c.getContext('2d');c.width=innerWidth;c.height=innerHeight;let a=[...Array(120)].map(()=>({x:Math.random()*c.width,y:Math.random()*c.height,r:2+Math.random()*4,v:1+Math.random()*2}));
+setInterval(()=>{x.clearRect(0,0,c.width,c.height);a.forEach(o=>{x.fillText('❤️',o.x,o.y);o.y+=o.v;if(o.y>c.height)o.y=0;});},30);
+</script></body></html>
